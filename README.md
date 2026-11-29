@@ -26,3 +26,7 @@ Open `index.html` in a browser, then add or drop a batch of photos onto the page
 - **Saved setups:** stored in the browser
 
 JPEG, PNG and WebP work everywhere. HEIC photos open in Safari; in other browsers, export them as JPEG first.
+
+## Development
+
+There is no build step: edit `index.html` and reload. `CLAUDE.md` describes how the code fits together, and `docs/HANDOFF.md` has the project status, ideas for next steps and how to run the checks in `tests/`.
